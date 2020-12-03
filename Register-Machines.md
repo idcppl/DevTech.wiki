@@ -3,17 +3,17 @@
 
 ## Simple Machine
 ```zs
-RegisterMachine.CreateSimpleMachine(id as int, location as string, recipeMap as RecipeMap, overlay as IOverlayRenderer, tier as int);
+RegisterMachine.CreateSimpleMachine(id as int, location as string, recipeMap as RecipeMap, overlay as OverlayRenderer, tier as int);
 ```
 
 ## Simple Generator
 ```zs
-RegisterMachine.CreateSimpleGenerator(id as int, location as string, fuelRecipeMap as FuelRecipeMap, overlay as IOverlayRenderer, tier as int);
+RegisterMachine.CreateSimpleGenerator(id as int, location as string, fuelRecipeMap as FuelRecipeMap, overlay as OverlayRenderer, tier as int);
 ```
 
 ## Macerator esque machine
 ```zs
-RegisterMachine.CreateMacerator(id as int, location as string, recipeMap as RecipeMap, overlay as IOverlayRenderer, tier as int, outputAmount as int);
+RegisterMachine.CreateMacerator(id as int, location as string, recipeMap as RecipeMap, overlay as OverlayRenderer, tier as int, outputAmount as int);
 ```
 
 ## Chest
