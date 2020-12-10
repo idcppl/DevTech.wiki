@@ -4,16 +4,19 @@
 ## Simple Machine
 ```zs
 RegisterMachine.CreateSimpleMachine(id as int, location as string, recipeMap as RecipeMap, overlay as OverlayRenderer, tier as int);
+RegisterMachine.CreateSimpleMachine(id as int, location as string, recipeMap as RecipeMap, overlay as Overlays, tier as int);
 ```
 
 ## Simple Generator
 ```zs
 RegisterMachine.CreateSimpleGenerator(id as int, location as string, fuelRecipeMap as FuelRecipeMap, overlay as OverlayRenderer, tier as int);
+RegisterMachine.CreateSimpleGenerator(id as int, location as string, fuelRecipeMap as FuelRecipeMap, overlay as Overlays, tier as int);
 ```
 
 ## Macerator esque machine
 ```zs
 RegisterMachine.CreateMacerator(id as int, location as string, recipeMap as RecipeMap, overlay as OverlayRenderer, tier as int, outputAmount as int);
+RegisterMachine.CreateMacerator(id as int, location as string, recipeMap as RecipeMap, overlay as Overlays, tier as int, outputAmount as int);
 ```
 
 ## Chest
@@ -38,5 +41,5 @@ RegisterMachine.CreateQuantumTank(id as int, location as string, tier as int, st
 
 ## Fluid Collector
 ```zs
-RegisterMachine.CreateFluidCollector(id as int, location as string, tier as int, fluid as ILiquidStack, fluidAmount);
+RegisterMachine.CreateFluidCollector(id as int, nameID as string, tier as string, fluid as ILiquidStack, cycleLength as int, tankSize as int);
 ```
