@@ -23,3 +23,5 @@ IRecipeMap.recipeMapBuilder(name as string, minInputs as int, maxInputs as int, 
     .setProgressBar(texture as TextureArea, moveType as MoveType)
     .build();
 ```
+
+Can also build the recipe as a `IntCircuitRecipeBuilder` with `.buildCircuit();` and as a `BlastRecipeBuilder` with `.buildBlast()`
